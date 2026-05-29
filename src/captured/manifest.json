@@ -1,0 +1,152 @@
+{
+  "sign-in": {
+    "file": "sign-in.html",
+    "source": "02-invites.html",
+    "path": "/sign-in",
+    "label": "Sign in"
+  },
+  "discover": {
+    "file": "discover.html",
+    "source": "01-discover.html",
+    "path": "/discover",
+    "label": "Discover"
+  },
+  "notifications": {
+    "file": "notifications.html",
+    "source": "04-notifications.html",
+    "path": "/notifications",
+    "label": "Notifications"
+  },
+  "profile": {
+    "file": "profile.html",
+    "source": "05-profile.html",
+    "path": "/profile",
+    "label": "Profile (empty)"
+  },
+  "dashboard": {
+    "file": "dashboard.html",
+    "source": "06-dashboard.html",
+    "path": "/dashboard",
+    "label": "Dashboard"
+  },
+  "dashboard-insights": {
+    "file": "dashboard-insights.html",
+    "source": "12-dashboard-insights.html",
+    "path": "/dashboard/insights",
+    "label": "Dashboard \u203a Insights"
+  },
+  "dashboard-cashback": {
+    "file": "dashboard-cashback.html",
+    "source": "13-dashboard-cashback.html",
+    "path": "/dashboard/cashback",
+    "label": "Dashboard \u203a Cashback"
+  },
+  "global-search": {
+    "file": "global-search.html",
+    "source": "08-global-search.html",
+    "path": "/global-search",
+    "label": "Global search"
+  },
+  "bookmarks": {
+    "file": "bookmarks.html",
+    "source": "09-bookmarks.html",
+    "path": "/bookmarks",
+    "label": "Bookmarks"
+  },
+  "settings": {
+    "file": "settings.html",
+    "source": "10-settings.html",
+    "path": "/settings",
+    "label": "Settings"
+  },
+  "user-profile": {
+    "file": "user-profile.html",
+    "source": "07-profile-bernadette.html",
+    "path": "/bernadette",
+    "label": "User profile (Bernadette)"
+  },
+  "list-detail": {
+    "file": "list-detail.html",
+    "source": "14-list-detail.html",
+    "path": "/bernadette/lists/skincare-must-have",
+    "label": "List detail"
+  },
+  "brand-collabs": {
+    "file": "brand-collabs.html",
+    "source": "11-brand-collabs.html",
+    "path": "/brand-collabs",
+    "label": "Brand Collabs \u203a Active"
+  },
+  "campaign-respond-to-invite": {
+    "file": "campaign-respond-to-invite.html",
+    "source": "21-campaign-respond-to-invite.html",
+    "path": "/campaign/78",
+    "label": "Campaign \u203a Respond to invite"
+  },
+  "campaign-product-selection": {
+    "file": "campaign-product-selection.html",
+    "source": "22-step-product-selection.html",
+    "path": "/campaign/78/product",
+    "label": "Campaign \u203a Product selection"
+  },
+  "campaign-delivery-confirm": {
+    "file": "campaign-delivery-confirm.html",
+    "source": "23-step-delivery-confirm.html",
+    "path": "/campaign/78/delivery",
+    "label": "Campaign \u203a Confirm address"
+  },
+  "campaign-delivery-awaiting": {
+    "file": "campaign-delivery-awaiting.html",
+    "source": "24-step-delivery-awaiting.html",
+    "path": "/campaign/78/awaiting-tracking",
+    "label": "Campaign \u203a Awaiting tracking"
+  },
+  "campaign-delivery-shipped": {
+    "file": "campaign-delivery-shipped.html",
+    "source": "26-step-delivery-shipped.html",
+    "path": "/campaign/78/shipped",
+    "label": "Campaign \u203a Shipped"
+  },
+  "campaign-content-prompt": {
+    "file": "campaign-content-prompt.html",
+    "source": "28-step-content-upload-prompt.html",
+    "path": "/campaign/78/content",
+    "label": "Campaign \u203a Content prompt"
+  },
+  "campaign-add-content": {
+    "file": "campaign-add-content.html",
+    "source": "29-step-content-add-form.html",
+    "path": "/campaign/78/add-content",
+    "label": "Campaign \u203a Add content form"
+  },
+  "campaign-content-submitted": {
+    "file": "campaign-content-submitted.html",
+    "source": "33-step-content-ready-to-submit.html",
+    "path": "/campaign/78/ready-to-submit",
+    "label": "Campaign \u203a Draft ready"
+  },
+  "campaign-under-review": {
+    "file": "campaign-under-review.html",
+    "source": "34-step-content-under-review.html",
+    "path": "/campaign/78/under-review",
+    "label": "Campaign \u203a Under review"
+  },
+  "campaign-changes-requested": {
+    "file": "campaign-changes-requested.html",
+    "source": "35-step-changes-requested.html",
+    "path": "/campaign/78/changes-requested",
+    "label": "Campaign \u203a Changes requested"
+  },
+  "campaign-time-to-post": {
+    "file": "campaign-time-to-post.html",
+    "source": "36-step-publish-time-to-post.html",
+    "path": "/campaign/78/time-to-post",
+    "label": "Campaign \u203a Time to post"
+  },
+  "campaign-congrats": {
+    "file": "campaign-congrats.html",
+    "source": "38-step-publish-congrats.html",
+    "path": "/campaign/78/congrats",
+    "label": "Campaign \u203a Congrats"
+  }
+}
